@@ -96,14 +96,6 @@ gpgcheck=1
 gpgkey=https://zypp.postgresql.org/keys/PGDG-RPM-GPG-KEY-SLES15
 repo_gpgcheck = 1
 
-[pgdg14]
-name=PostgreSQL 14 for openSUSE Leap $releasever - $basearch
-baseurl=https://download.postgresql.org/pub/repos/zypp/14/suse/sles-$releasever-$basearch
-enabled=1
-gpgcheck=1
-gpgkey=https://zypp.postgresql.org/keys/PGDG-RPM-GPG-KEY-SLES15
-repo_gpgcheck = 1
-
 # PGDG openSUSE Leap testing common repository
 
 [pgdg-common-testing]
@@ -291,14 +283,6 @@ repo_gpgcheck = 1
 [pgdg15-debuginfo]
 name=PostgreSQL 15 for openSUSE Leap $releasever - $basearch - Debuginfo
 baseurl=https://zypp-debuginfo.postgresql.org/debug/15/suse/sles-$releasever-$basearch
-enabled=0
-gpgcheck=1
-gpgkey=https://zypp.postgresql.org/keys/PGDG-RPM-GPG-KEY-SLES15
-repo_gpgcheck = 1
-
-[pgdg14-debuginfo]
-name=PostgreSQL 14 for openSUSE Leap $releasever - $basearch - Debuginfo
-baseurl=https://zypp-debuginfo.postgresql.org/debug/14/suse/sles-$releasever-$basearch
 enabled=0
 gpgcheck=1
 gpgkey=https://zypp.postgresql.org/keys/PGDG-RPM-GPG-KEY-SLES15

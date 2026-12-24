@@ -93,14 +93,6 @@ gpgcheck=1
 gpgkey=https://download.postgresql.org/pub/repos/yum/keys/PGDG-RPM-GPG-KEY-AMAZONLINUX
 repo_gpgcheck = 1
 
-[pgdg14]
-name=PostgreSQL 14 for Amazon Linux $releasever - $basearch
-baseurl=https://download.postgresql.org/pub/repos/yum/14/amzn/amzn-$releasever-$basearch
-enabled=1
-gpgcheck=1
-gpgkey=https://download.postgresql.org/pub/repos/yum/keys/PGDG-RPM-GPG-KEY-AMAZONLINUX
-repo_gpgcheck = 1
-
 # PGDG Amazon Linux Source RPMs (SRPMS) repositories
 
 [pgdg-source-common]
@@ -159,14 +151,6 @@ gpgcheck=1
 gpgkey=https://download.postgresql.org/pub/repos/yum/keys/PGDG-RPM-GPG-KEY-AMAZONLINUX
 repo_gpgcheck = 1
 
-[pgdg14-source]
-name=PostgreSQL 14 for Amazon Linux $releasever - $basearch - Source
-baseurl=https://dnf-srpms.postgresql.org/srpms/14/amzn/amzn-$releasever-$basearch
-enabled=0
-gpgcheck=1
-gpgkey=https://download.postgresql.org/pub/repos/yum/keys/PGDG-RPM-GPG-KEY-AMAZONLINUX
-repo_gpgcheck = 1
-
 # Debuginfo/debugsource repositories
 
 [pgdg-common-debuginfo]
@@ -220,14 +204,6 @@ repo_gpgcheck = 1
 [pgdg15-debuginfo]
 name=PostgreSQL 15 for Amazon Linux $releasever - $basearch - Debuginfo
 baseurl=https://dnf-debuginfo.postgresql.org/debug/15/amzn/amzn-$releasever-$basearch
-enabled=0
-gpgcheck=1
-gpgkey=https://download.postgresql.org/pub/repos/yum/keys/PGDG-RPM-GPG-KEY-AMAZONLINUX
-repo_gpgcheck = 1
-
-[pgdg14-debuginfo]
-name=PostgreSQL 14 for Amazon Linux $releasever - $basearch - Debuginfo
-baseurl=https://dnf-debuginfo.postgresql.org/debug/14/amzn/amzn-$releasever-$basearch
 enabled=0
 gpgcheck=1
 gpgkey=https://download.postgresql.org/pub/repos/yum/keys/PGDG-RPM-GPG-KEY-AMAZONLINUX

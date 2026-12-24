@@ -102,14 +102,6 @@ gpgcheck=1
 gpgkey=https://yum.postgresql.org/keys/PGDG-RPM-GPG-KEY-Fedora
 repo_gpgcheck = 1
 
-[pgdg14]
-name=PostgreSQL 14 for RHEL / Rocky / AlmaLinux $releasever - $basearch
-baseurl=https://download.postgresql.org/pub/repos/yum/14/redhat/rhel-$releasever-$basearch
-enabled=1
-gpgcheck=1
-gpgkey=https://yum.postgresql.org/keys/PGDG-RPM-GPG-KEY-Fedora
-repo_gpgcheck = 1
-
 # PGDG RHEL / Rocky / AlmaLinux Updates Testing common repositories.
 
 [pgdg-common-testing]
@@ -149,14 +141,6 @@ repo_gpgcheck = 1
 [pgdg15-updates-testing]
 name=PostgreSQL 15 for RHEL / Rocky / AlmaLinux $releasever - $basearch - Updates testing
 baseurl=https://download.postgresql.org/pub/repos/yum/testing/15/redhat/rhel-$releasever-$basearch
-enabled=0
-gpgcheck=1
-gpgkey=https://yum.postgresql.org/keys/PGDG-RPM-GPG-KEY-Fedora
-repo_gpgcheck = 1
-
-[pgdg14-updates-testing]
-name=PostgreSQL 14 for RHEL / Rocky / AlmaLinux $releasever - $basearch - Updates testing
-baseurl=https://download.postgresql.org/pub/repos/yum/testing/14/redhat/rhel-$releasever-$basearch
 enabled=0
 gpgcheck=1
 gpgkey=https://yum.postgresql.org/keys/PGDG-RPM-GPG-KEY-Fedora
@@ -240,22 +224,6 @@ gpgcheck=1
 gpgkey=https://yum.postgresql.org/keys/PGDG-RPM-GPG-KEY-Fedora
 repo_gpgcheck = 1
 
-[pgdg14-source]
-name=PostgreSQL 14 for RHEL / Rocky / AlmaLinux $releasever - $basearch - Source
-baseurl=https://download.postgresql.org/pub/repos/yum/srpms/14/redhat/rhel-$releasever-$basearch
-enabled=0
-gpgcheck=1
-gpgkey=https://yum.postgresql.org/keys/PGDG-RPM-GPG-KEY-Fedora
-repo_gpgcheck = 1
-
-[pgdg14-source-updates-testing]
-name=PostgreSQL 14 for RHEL / Rocky / AlmaLinux $releasever - $basearch - Source updates testing
-baseurl=https://download.postgresql.org/pub/repos/yum/srpms/testing/14/redhat/rhel-$releasever-$basearch
-enabled=0
-gpgcheck=1
-gpgkey=https://yum.postgresql.org/keys/PGDG-RPM-GPG-KEY-Fedora
-repo_gpgcheck = 1
-
 # Debuginfo/debugsource repositories for the common repo
 
 [pgdg-common-debuginfo]
@@ -292,14 +260,6 @@ gpgcheck=1
 gpgkey=https://yum.postgresql.org/keys/PGDG-RPM-GPG-KEY-Fedora
 repo_gpgcheck = 1
 
-[pgdg14-debuginfo]
-name=PostgreSQL 14 for RHEL / Rocky / AlmaLinux $releasever - $basearch - Debuginfo
-baseurl=https://dnf-debuginfo.postgresql.org/debug/14/redhat/rhel-$releasever-$basearch
-enabled=0
-gpgcheck=1
-gpgkey=https://yum.postgresql.org/keys/PGDG-RPM-GPG-KEY-Fedora
-repo_gpgcheck = 1
-
 # Debuginfo/debugsource packages for testing repos
 
 [pgdg18-updates-testing-debuginfo]
@@ -329,14 +289,6 @@ repo_gpgcheck = 1
 [pgdg15-updates-testing-debuginfo]
 name=PostgreSQL 15 for RHEL / Rocky / AlmaLinux $releasever - $basearch - Debuginfo
 baseurl=https://dnf-debuginfo.postgresql.org/testing/debug/15/redhat/rhel-$releasever-$basearch
-enabled=0
-gpgcheck=1
-gpgkey=https://yum.postgresql.org/keys/PGDG-RPM-GPG-KEY-Fedora
-repo_gpgcheck = 1
-
-[pgdg14-updates-testing-debuginfo]
-name=PostgreSQL 14 for RHEL / Rocky / AlmaLinux $releasever - $basearch - Debuginfo
-baseurl=https://dnf-debuginfo.postgresql.org/testing/debug/14/redhat/rhel-$releasever-$basearch
 enabled=0
 gpgcheck=1
 gpgkey=https://yum.postgresql.org/keys/PGDG-RPM-GPG-KEY-Fedora

@@ -104,14 +104,6 @@ gpgcheck=1
 gpgkey=https://yum.postgresql.org/keys/PGDG-RPM-GPG-KEY-Fedora
 repo_gpgcheck = 1
 
-[pgdg14]
-name=PostgreSQL 14 for Fedora $releasever - $basearch
-baseurl=https://download.postgresql.org/pub/repos/yum/14/fedora/fedora-$releasever-$basearch
-enabled=1
-gpgcheck=1
-gpgkey=https://yum.postgresql.org/keys/PGDG-RPM-GPG-KEY-Fedora
-repo_gpgcheck = 1
-
 # PGDG Fedora testing common repository
 
 [pgdg-common-testing]
@@ -123,7 +115,7 @@ gpgkey=https://yum.postgresql.org/keys/PGDG-RPM-GPG-KEY-Fedora
 repo_gpgcheck = 1
 
 # PGDG Fedora Updates Testing repositories (These packages should not be used in production).
-# Available for 14 and above.
+# Available for 15 and above.
 
 [pgdg20-updates-testing]
 name=PostgreSQL 20 for Fedora $releasever - $basearch - Updates testing
@@ -168,14 +160,6 @@ repo_gpgcheck = 1
 [pgdg15-updates-testing]
 name=PostgreSQL 15 for Fedora $releasever - $basearch - Updates testing
 baseurl=https://download.postgresql.org/pub/repos/yum/testing/15/fedora/fedora-$releasever-$basearch
-enabled=0
-gpgcheck=1
-gpgkey=https://yum.postgresql.org/keys/PGDG-RPM-GPG-KEY-Fedora
-repo_gpgcheck = 1
-
-[pgdg14-updates-testing]
-name=PostgreSQL 14 for Fedora $releasever - $basearch - Updates testing
-baseurl=https://download.postgresql.org/pub/repos/yum/testing/14/fedora/fedora-$releasever-$basearch
 enabled=0
 gpgcheck=1
 gpgkey=https://yum.postgresql.org/keys/PGDG-RPM-GPG-KEY-Fedora
@@ -251,22 +235,6 @@ gpgcheck=1
 gpgkey=https://yum.postgresql.org/keys/PGDG-RPM-GPG-KEY-Fedora
 repo_gpgcheck = 1
 
-[pgdg14-source]
-name=PostgreSQL 14 for Fedora $releasever - $basearch - Source
-baseurl=https://download.postgresql.org/pub/repos/yum/srpms/14/fedora/fedora-$releasever-$basearch
-enabled=0
-gpgcheck=1
-gpgkey=https://yum.postgresql.org/keys/PGDG-RPM-GPG-KEY-Fedora
-repo_gpgcheck = 1
-
-[pgdg14-source-updates-testing]
-name=PostgreSQL 14 for Fedora $releasever - $basearch - Source updates testing
-baseurl=https://download.postgresql.org/pub/repos/yum/srpms/testing/14/fedora/fedora-$releasever-$basearch
-enabled=0
-gpgcheck=1
-gpgkey=https://yum.postgresql.org/keys/PGDG-RPM-GPG-KEY-Fedora
-repo_gpgcheck = 1
-
 # Debuginfo/debugsource repositories for the common repo
 
 [pgdg-common-debuginfo]
@@ -303,14 +271,6 @@ gpgcheck=1
 gpgkey=https://yum.postgresql.org/keys/PGDG-RPM-GPG-KEY-Fedora
 repo_gpgcheck = 1
 
-[pgdg14-debuginfo]
-name=PostgreSQL 14 for Fedora $releasever - $basearch - Debuginfo
-baseurl=https://dnf-debuginfo.postgresql.org/debug/14/fedora/fedora-$releasever-$basearch
-enabled=0
-gpgcheck=1
-gpgkey=https://yum.postgresql.org/keys/PGDG-RPM-GPG-KEY-Fedora
-repo_gpgcheck = 1
-
 # Debuginfo/debugsource repositories for testing repos
 
 [pgdg17-updates-testing-debuginfo]
@@ -332,14 +292,6 @@ repo_gpgcheck = 1
 [pgdg15-updates-testing-debuginfo]
 name=PostgreSQL 15 for Fedora $releasever - $basearch - Debuginfo testing
 baseurl=https://dnf-debuginfo.postgresql.org/testing/debug/15/fedora/fedora-$releasever-$basearch
-enabled=0
-gpgcheck=1
-gpgkey=https://yum.postgresql.org/keys/PGDG-RPM-GPG-KEY-Fedora
-repo_gpgcheck = 1
-
-[pgdg14-updates-testing-debuginfo]
-name=PostgreSQL 14 for Fedora $releasever - $basearch - Debuginfo testing
-baseurl=https://dnf-debuginfo.postgresql.org/testing/debug/14/fedora/fedora-$releasever-$basearch
 enabled=0
 gpgcheck=1
 gpgkey=https://yum.postgresql.org/keys/PGDG-RPM-GPG-KEY-Fedora
