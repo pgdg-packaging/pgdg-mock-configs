@@ -13,6 +13,7 @@ Usage:
 - Building package on Rocky 9 and against PostgreSQL 17: sudo mock -r pgdg-rocky-9-pg17-x86_64 package.src.rpm
 - Building package on Rocky 10 and against PostgreSQL 18: sudo mock -r pgdg-rocky-10-pg18-x86_64 package.src.rpm
 - Building package on Amazon Linux 2023 and against PostgreSQL 17: sudo mock -r pgdg-amazonlinux-2023-pg17-x86_64 package.src.rpm
+- Building package on openSUSE Leap 16.1 and against PostgreSQL 18: sudo mock -r pgdg-opensuse-leap-16.1-pg18-x86_64 package.src.rpm
 - Building package on openSUSE Leap 16 and against PostgreSQL 17: sudo mock -r pgdg-opensuse-leap-16-pg17-x86_64 package.src.rpm
 - Building package on openSUSE Leap 15.6 and against PostgreSQL 17: sudo mock -r pgdg-opensuse-leap-15.6-pg17-x86_64 package.src.rpm
 
